@@ -46,7 +46,7 @@ Folder photos show first, then photos added from the admin page.
 ## First-time setup on the salon's Cloudflare
 Do these once, signed in to the salon's Cloudflare account.
 
-1. **Database**: Storage & Databases → D1 → Create → name it `bow-nails-website`. Copy its **Database ID** into `wrangler.toml` (replace `PASTE-THE-DATABASE-ID-HERE`). The tables create themselves on first use. If you'd like, you can paste `migrations/0001_bow_nails_website.sql` into the D1 console, but you don't have to.
+1. **Database**: done. The D1 database `bow-nails-website` is created and its ID is in `wrangler.toml`. The tables create themselves on first use. If you'd like, you can paste `migrations/0001_bow_nails_website.sql` into the D1 console, but you don't have to.
 2. **Photo storage**: R2 → turn it on (free tier) → Create bucket → name it `bow-nails-photos`.
 3. **Connect GitHub**: Workers & Pages → Create → Import a repository → choose this website's repo. Build command: none. Deploy command: `npx wrangler deploy`. Every push to `main` goes live in about a minute.
 4. **Admin PIN**: in the worker → Settings → Variables and Secrets → add a **Secret** named `ADMIN_PIN` with 6 to 8 digits. Easy PINs like 123456 or 111111 are refused.

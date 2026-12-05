@@ -7,11 +7,11 @@ directory = "./public"
 binding = "ASSETS"
 run_worker_first = ["/api/*", "/img/*"]
 
-# The salon's D1 database. Create it in Cloudflare (Storage & Databases > D1), then paste its ID here.
+# The salon's D1 database (salon Cloudflare account). Do not change this block.
 [[d1_databases]]
 binding = "DB"
 database_name = "bow-nails-website"
-database_id = "PASTE-THE-DATABASE-ID-HERE"
+database_id = "473955a8-411f-44a6-9e75-2f2648ad204b"
 
 # Photos uploaded from the admin page. Create an R2 bucket with this name.
 [[r2_buckets]]
