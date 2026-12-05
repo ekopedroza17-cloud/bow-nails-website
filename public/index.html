@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bow Nails Beauty Bar</title>
+<meta name="description" content="Nails, lashes and foot spa in a bright, pretty little space. Book online, or plan a bridal shower.">
+<meta name="theme-color" content="#f8a8c6">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Marcellus&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="#home">BOW NAILS</a>
+  <div class="links" id="links"></div>
+  <a class="btn" href="#book">Book</a>
+</div><div class="tabs" id="tabs"></div></nav>
+
+<main>
+<div class="view" data-v="home">
+  <header class="hero"><div class="wrap">
+    <h1 class="word">BOW<br>NAILS</h1>
+    <div class="sub">BEAUTY BAR</div>
+    <p class="lead">Nails, lashes and foot spa in a bright, pretty little space. Book a seat for yourself, your bestie, or the whole bridal party.</p>
+    <div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn line" href="#events">Plan a bridal shower</a></div>
+  </div></header>
+  <div class="strip"><div class="wrap">
+    <div><div><b>Regular manicure</b><span id="s1"></span></div></div>
+    <div><div><b>UV gel manicure</b><span id="s2"></span></div></div>
+    <div><div><b>Lash extensions</b><span id="s3"></span></div></div>
+    <div><div><b>Events</b>Bridal showers and parties</div></div>
+  </div></div>
+  <section class="band"><div class="wrap">
+    <div class="inbox" id="inhome" hidden></div>
+    <div class="head"><h2>Where to next?</h2></div>
+    <div class="go3" id="go3"></div>
+  </div></section>
+</div>
+
+<div class="view" data-v="menu">
+  <div class="ptop"><div class="wrap"><h2>The menu</h2><p>Nails, lashes, spa and packages. All prices in pesos.</p></div></div>
+  <section class="band" style="padding-top:44px"><div class="wrap"><div class="menu" id="menulist"></div><a class="btn" href="#book">Book an appointment</a></div></section>
+</div>
+
+<div class="view" data-v="book">
+  <div class="ptop"><div class="wrap"><h2>Book a seat</h2><p>Pick any time within opening hours, 10 AM to 9 PM. Your booking goes straight to our Facebook Messenger, and we confirm your seat there.</p><div class="inbox" id="inbook" hidden></div></div></div>
+  <section class="band" style="padding-top:44px"><div class="wrap">
+    <div class="book">
+      <div class="panel">
+        <section><div class="stepn"><h3>Services</h3><span>Choose one or more</span></div><div class="cat" id="cats"></div><div class="opts" id="svc"></div><div id="lk"></div></section>
+        <section><div class="stepn"><h3>Add-ons</h3><span>Optional</span></div><div class="opts" id="adds"></div></section>
+        <section><div class="stepn"><h3>Date and time</h3></div><div class="days" id="days"></div><div class="opts" id="slots"></div><p class="hint" id="hint"></p></section>
+        <section><div class="stepn"><h3>Your details</h3></div>
+          <div class="f">
+            <label>Your name<input id="bname" autocomplete="name" maxlength="60"></label>
+            <label>Mobile number <span class="opt">optional</span><input id="bcontact" type="tel" autocomplete="tel" maxlength="30"></label>
+            <label class="full">Requests <span class="opt">optional</span><textarea id="breq" maxlength="300" placeholder="A favourite nail tech, nail shape and length, a design idea, or allergies"></textarea></label>
+            <label class="trap" aria-hidden="true">Website<input id="bweb" tabindex="-1" autocomplete="off"></label>
+          </div>
+        </section>
+      </div>
+      <aside class="panel sum" aria-live="polite">
+        <div id="box">
+          <h3>Your appointment</h3>
+          <div id="rows"></div>
+          <div class="tot"><span>Total</span><b id="tot">₱0</b></div>
+          <p class="when" id="when"></p>
+          <p class="err" id="berr"></p>
+          <button class="btn" id="go">Confirm booking</button>
+          <p class="small" style="margin-top:14px;text-align:center">Pay at the salon with GCash, Maya or cash.</p>
+        </div>
+        <div class="done" id="done">
+          <span class="small">Booking saved</span><h3>Tap Send in Messenger</h3>
+          <p class="when" id="dtxt"></p>
+          <div class="msgr" id="dmsgr"></div>
+          <button class="btn line" id="again" style="margin-top:14px">Make another booking</button>
+        </div>
+      </aside>
+    </div>
+  </div></section>
+</div>
+
+<div class="view" data-v="looks">
+  <div class="ptop"><div class="wrap"><h2>This season's looks</h2><p>See something you love? Tap "Book this look" and it goes straight into your booking.</p></div></div>
+  <section class="band" style="padding-top:44px"><div class="wrap"><div class="gal" id="gal"></div></div></section>
+</div>
+
+<div class="view" data-v="events">
+  <div class="events">
+  <div class="wrap" style="padding-block:clamp(48px,7vw,96px) 0"><h2>Bridal showers and celebrations</h2><p class="intro">Bring the bride, the barkada or the whole entourage. We set the space aside for you, so it feels like your own little party.</p></div>
+  <section class="band" style="padding-top:44px"><div class="wrap">
+    <div class="pk" id="pk"></div>
+    <div class="eg">
+      <div class="top"><h2 class="h2s">From our events</h2><p>Matching sets, balloon corners and a very happy bride. Tap a picture to see it bigger.</p></div>
+      <div class="mos" id="mos"></div>
+      <p class="small" id="mosnote" style="margin-top:12px"></p>
+    </div>
+    <div class="enq" id="enq">
+      <div class="why">
+        <h2 class="h2s">Tell us about your event</h2>
+        <p>Choose a service for your guests and see the estimate right away. Your enquiry opens in our Facebook Messenger, and we reply there within the day.</p>
+        <ol class="steps"><li>Send your enquiry with a date and group size</li><li>We confirm the date and the final quote</li><li>A deposit holds your slot</li><li>Arrive, relax and celebrate</li></ol>
+      </div>
+      <div class="panel" aria-live="polite">
+        <form id="ef" novalidate>
+          <div class="lbl">Event type</div>
+          <div class="opts" id="etype"></div>
+          <div class="lbl">Service for each guest</div>
+          <div class="opts" id="egsvc"></div>
+          <div class="lbl">Treat for the bride or celebrant</div>
+          <div class="opts" id="ebride"></div>
+          <div class="f">
+            <label>Preferred date<input type="date" id="edate"></label>
+            <label>Number of guests<div class="stepper"><button type="button" data-g="-1" aria-label="Fewer guests">−</button><input id="eguests" inputmode="numeric" value="8" aria-label="Guests"><button type="button" data-g="1" aria-label="More guests">+</button></div></label>
+            <label>Your name<input id="ename" autocomplete="name" maxlength="60"></label>
+            <label>Mobile number <span class="opt">optional</span><input id="ephone" type="tel" autocomplete="tel" maxlength="30"></label>
+            <label class="full">Anything we should know? <span class="opt">optional</span><textarea id="enote" maxlength="500" placeholder="Theme colours, the bride's nail idea, add-ons like chrome or charms"></textarea></label>
+            <label class="trap" aria-hidden="true">Website<input id="eweb" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="est"><span>Estimated total</span><b id="etot">₱0</b></div>
+          <p class="small" id="ebreak"></p>
+          <p class="err" id="eerr"></p>
+          <button class="btn" type="submit" id="esend" style="width:100%;margin-top:6px">Send enquiry</button>
+        </form>
+        <div class="done" id="edone"><span class="small">Enquiry received</span><h3>Let's celebrate</h3><p class="when" id="edtxt"></p><div class="msgr" id="emsgr"></div><button class="btn line" id="eagain" style="margin-top:14px">Send another</button></div>
+      </div>
+    </div>
+    <p class="small" style="margin-top:22px">The estimate uses our menu prices. We'll confirm the final quote with you.</p>
+  </div></section>
+  </div>
+</div>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Event photo"><figure><div class="pic" id="lbpic"></div><figcaption><div><b id="lbt"></b><span class="small" id="lbd"></span></div><div class="ibtns"><button id="lbp" aria-label="Previous photo">←</button><button id="lbn" aria-label="Next photo">→</button><button id="lbx" aria-label="Close">✕</button></div></figcaption></figure></div>
+
+<footer id="visit"><div class="wrap">
+  <div><div class="fw">BOW<br>NAILS</div><a class="btn" href="#book" style="margin-top:28px">Book an appointment</a></div>
+  <div><h4>Hours</h4><p id="fhours"></p></div>
+  <div><h4>Contact</h4><p id="fcontact"></p></div>
+  <div><h4>Find us</h4><p id="faddr"></p></div>
+  <div class="base"><span>Bow Nails Beauty Bar</span><span>Pay with GCash, Maya or cash</span></div>
+</div></footer>
+
+<script src="/site.js"></script>
+</body>
+</html>

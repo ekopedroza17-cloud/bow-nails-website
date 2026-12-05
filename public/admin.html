@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bow Nails Admin</title>
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Marcellus&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body class="adm">
+<div id="signin" class="signin">
+  <div class="card">
+    <div class="fw">BOW<br>NAILS</div>
+    <p class="small">Website admin</p>
+    <div class="dots" id="dots"></div>
+    <div class="pad" id="pad"></div>
+    <p class="err" id="perr"></p>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <nav><div class="wrap">
+    <span class="mark">BOW NAILS <span class="small">admin</span></span>
+    <div class="links" id="atabs"></div>
+    <a class="btn line" href="/" target="_blank" rel="noopener">View site</a>
+    <button class="btn line" id="logout">Sign out</button>
+  </div><div class="tabs" id="atabs2"></div></nav>
+  <main class="wrap amain">
+    <section data-t="bookings"><div class="ah"><h2>Bookings</h2><div class="opts" id="bfilter"></div></div><div id="blist"></div></section>
+    <section data-t="events"><div class="ah"><h2>Event enquiries</h2><div class="opts" id="efilter"></div></div><div id="elist"></div></section>
+    <section data-t="prices">
+      <div class="ah"><h2>Prices</h2><div class="row"><input id="pfind" placeholder="Find a service" aria-label="Find a service"><button class="btn line" id="preset">Use printed menu</button><button class="btn" id="psave">Save prices</button></div></div>
+      <p class="small">Changed prices turn pink until you save. Use numbers only, like 430, or 10/100 for a pair.</p>
+      <p class="msg" id="pmsg"></p>
+      <div id="plist" class="plist"></div>
+    </section>
+    <section data-t="photos">
+      <div class="ah"><h2>Photos</h2></div>
+      <div class="panel up">
+        <h3>Add photos from this phone or computer</h3>
+        <div class="opts" id="ugal"></div>
+        <label class="btn line pickbtn">Choose photos<input type="file" id="ufile" accept="image/*" multiple hidden></label>
+        <div id="uqueue"></div>
+        <p class="msg" id="umsg"></p>
+      </div>
+      <div id="glist"></div>
+    </section>
+    <section data-t="details">
+      <div class="ah"><h2>Salon details</h2></div>
+      <form id="dform" class="panel f" novalidate>
+        <label class="full">Messenger link <span class="opt">for the "Send to Bow Nails on Messenger" button, like https://m.me/yourpage</span><input id="dmessenger" inputmode="url" placeholder="https://m.me/"></label>
+        <label>Phone for calls and texts<input id="dphone" inputmode="tel"></label>
+        <label>Opening hours<input id="dhours"></label>
+        <label class="full">Address<input id="daddress"></label>
+        <label class="full">Google Maps link <span class="opt">optional</span><input id="dmap" inputmode="url" placeholder="https://maps.app.goo.gl/"></label>
+        <div class="full row"><button class="btn" type="submit">Save details</button><p class="msg" id="dmsg"></p></div>
+      </form>
+      <p class="small" id="dcal" style="margin-top:14px"></p>
+    </section>
+  </main>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle"><div class="mbox">
+  <h3 id="mtitle"></h3><div id="mbody"></div><div class="row mbtns" id="mbtns"></div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/admin.js"></script>
+</body>
+</html>

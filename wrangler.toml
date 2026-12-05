@@ -1,0 +1,26 @@
+name = "bow-nails-website"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/img/*"]
+
+# The salon's D1 database. Create it in Cloudflare (Storage & Databases > D1), then paste its ID here.
+[[d1_databases]]
+binding = "DB"
+database_name = "bow-nails-website"
+database_id = "PASTE-THE-DATABASE-ID-HERE"
+
+# Photos uploaded from the admin page. Create an R2 bucket with this name.
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "bow-nails-photos"
+
+[vars]
+TIMECLOCK_URL = "https://bow-nails-timeclock.ekopedroza17.workers.dev"
+
+# Daily clean-up of old sign-in records.
+[triggers]
+crons = ["30 20 * * *"]

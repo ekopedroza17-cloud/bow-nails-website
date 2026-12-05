@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars
+# Original photos stay on this computer; only the resized copies in public/photos go online.
+photos/**/*
+!photos/looks/
+!photos/events/
+!photos/**/README.txt
+.claude/
